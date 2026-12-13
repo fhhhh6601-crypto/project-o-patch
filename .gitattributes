@@ -1,2 +1,2 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# 패치 파일은 SHA-256으로 확인하므로 줄바꿈을 바꾸지 않는다
+* -text

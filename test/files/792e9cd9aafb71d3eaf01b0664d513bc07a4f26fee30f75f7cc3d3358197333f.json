@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "passCount": 2,
+  "targets": [
+    { "kind": "wins",   "byChapter": [0, 0, 0, 1, 2] },
+    { "kind": "met",    "byChapter": [0, 0, 0, 1, 1] },
+    { "kind": "traits", "byChapter": [0, 0, 0, 1, 1] },
+    { "kind": "bond",   "byChapter": [0, 0, 0, 1, 2] },
+    { "kind": "mana",   "byChapter": [0, 0, 0, 4, 10] },
+    { "kind": "money",  "byChapter": [0, 0, 0, 5, 20] },
+    { "kind": "work",   "byChapter": [0, 0, 0, 2, 2] }
+  ],
+  "kinds": [
+    { "kind": "wins",   "text": "낯선 위험 앞에서 {n}번 이겨 낸다", "text4": "닥쳐오는 고비마다 물러서지 않고 {n}번 이겨 낸다", "brief": "위험 앞에서 버텨 보기", "brief4": "고비에서 물러서지 않기" },
+    { "kind": "met",    "text": "새 얼굴 {n}명과 안면을 튼다", "text4": "", "brief": "낯선 이와 인사 나누기", "brief4": "" },
+    { "kind": "traits", "text": "몸에 새 흔적 {n}개를 들인다", "text4": "", "brief": "몸에 새 흔적 새기기", "brief4": "" },
+    { "kind": "bond",   "text": "아는 사람과 친밀도를 {n}만큼 높인다", "text4": "", "brief": "누군가와 정 붙이기", "brief4": "" },
+    { "kind": "mana",   "text": "{stat을} {n} 올린다", "text4": "", "brief": "{stat} 갈고닦기", "brief4": "" },
+    { "kind": "money",  "text": "돈을 {n} 더 모은다", "text4": "", "brief": "주머니 채우기", "brief4": "" },
+    { "kind": "work",   "text": "직업 경험을 {n} 쌓는다", "text4": "", "brief": "일손 익히기", "brief4": "" },
+    { "kind": "cloth_trade", "text": "맡겨 둔 천 한 묶음을 판다", "text4": "", "brief": "창고의 천 처분하기", "brief4": "" }
+  ],
+  "paths": [
+    { "path": "hero",       "ch3": ["wins", "met", "bond"], "ch4": ["mana", "deed", "wins"],  "deedTarget": [0, 0, 0, 1, 1], "deedText": "곤경에 처한 사람을 {n}번 돕는다", "deedBrief": "곤경에 빠진 이 돕기" },
+    { "path": "merchant",   "ch3": ["met", "bond", "wins"], "ch4": ["mana", "deed", "money"], "deedTarget": [0, 0, 0, 1, 1], "deedText": "거래를 {n}번 성사시킨다", "deedBrief": "흥정 성사시키기" },
+    { "path": "adventurer", "ch3": ["wins", "met", "bond"], "ch4": ["mana", "deed", "wins"],  "deedTarget": [0, 0, 0, 1, 2], "deedText": "새로운 것을 {n}번 발견한다", "deedBrief": "처음 보는 것 찾기" },
+    { "path": "artist",     "ch3": ["met", "bond", "wins"], "ch4": ["mana", "deed", "met"],   "deedTarget": [0, 0, 0, 1, 1], "deedText": "사람들 앞에서 {n}번 공연한다", "deedBrief": "무대에 서 보기" },
+    { "path": "idler",      "ch3": ["deed", "bond", "met"], "ch4": ["mana", "deed", "bond"],  "deedTarget": [0, 0, 0, 1, 3], "deedText": "집에서 {n}번 쉬어 간다", "deedBrief": "집에서 숨 고르기" },
+    { "path": "rogue",      "ch3": ["wins", "met", "bond"], "ch4": ["mana", "money", "wins"], "deedTarget": [0, 0, 0, 1, 2], "deedText": "남모르는 길을 {n}번 찾아낸다", "deedBrief": "뒷길 알아 두기" },
+    { "path": "healer",     "ch3": ["bond", "met", "wins"], "ch4": ["mana", "deed", "bond"],  "deedTarget": [0, 0, 0, 1, 1], "deedText": "아픈 사람을 {n}번 돌본다", "deedBrief": "아픈 이 곁 지키기" },
+    { "path": "smith",      "ch3": ["wins", "met", "bond"], "ch4": ["mana", "money", "wins"], "deedTarget": [0, 0, 0, 1, 1], "deedText": "만든 물건을 {n}번 판다", "deedBrief": "만든 물건 팔아 보기" },
+    { "path": "cook",       "ch3": ["deed", "met", "bond"], "ch4": ["mana", "deed", "met"],   "deedTarget": [0, 0, 0, 1, 3], "deedText": "집에서 밥상을 {n}번 차린다", "deedBrief": "부엌에 서 보기" },
+    { "path": "detective",  "ch3": ["wins", "met", "bond"], "ch4": ["mana", "deed", "wins"],  "deedTarget": [0, 0, 0, 1, 2], "deedText": "단서를 {n}번 찾아낸다", "deedBrief": "단서 줍기" },
+    { "path": "",           "ch3": ["wins", "met", "bond"], "ch4": ["mana", "met", "bond"],   "deedTarget": [0, 0, 0, 1, 1], "deedText": "집에서 {n}번 쉬어 간다", "deedBrief": "집에서 숨 고르기" }
+  ],
+  "cardHint": "{passWord}을 해내면 합격 · 떨어져도 생은 이어진다. 줄을 누르면 자세한 조건이 보인다."
+}
